@@ -2,12 +2,16 @@ Gamma Correction:
 
 
 1.        Introduction
+
+
 Gamma correction or better known as “Gamma” is a nonlinear operation used to encode and decode luminance values in computer vision. The original primary purpose of Gamma Correction is to compensate the nonlinear behavior towards voltage applied of older display devices such as cathode ray tube (CRT) and liquid crystal display (LCD) monitors, ensuring that images’ color and brightness appear consistent across different display devices and natural to the human eye. This is due to the nonlinear human eye perception sensitivity in differentiating darker tones than lighter ones.
 Even though modern display technology such as light-emitting diode (LED) display does not have the nonlinear behavior like CRT and LCD had, gamma correction is still used today in display devices. The image signal processor (ISP) in these LED monitors emulate the nonlinear behavior of CRT and LCD monitors to maintain visual consistencies across different display devices, ensuring backwards compatibility with older display devices.
 ![image](https://github.com/user-attachments/assets/f65d33d2-525a-4988-bed5-1e44924fcaf2)
 
 
 2.        Mathematical Definition
+
+
 Gamma correction is defined by a power-law relationship between normalized input pixel and normalized output pixel value. Generally, the input pixels are normalized between 0 and 1. Note that the larger the value here, the brighter it is and vice versa.
 
 ![image](https://github.com/user-attachments/assets/84149a34-e6f2-41f2-aada-ea6edea496c9)
@@ -17,6 +21,10 @@ The only variable of this equation is gamma. If gamma variable is equal to one, 
 
 
 3.        Mechanism in Display Technologies:
+
+
+
+
 As discussed previously, in older display technologies such as CRT and LCD, the relationship between the input voltage and emitted light intensity was nonlinear. It was found that these display technologies follow a power-law function with an exponent (gamma variable). The nonlinearity implies that if any image were to be displayed as is without any correction (in other words, linearly), the images were darker than it was intended. Gamma correction fixes this issue through a two steps process, “encoding” or pre-correction the image and “decoding” post-correction the image for display.
 Let us define gamma variable as gamma_encode = 1 / gamma_decode in which gamma_decode = 2.2 (standard value of Gamma Correction). gamma_decode larger than one while gamma_encode, its inverse, is smaller than one.
 
@@ -30,6 +38,10 @@ Let us define gamma variable as gamma_encode = 1 / gamma_decode in which gamma_d
 
 
 4.        Standard Value of Gamma Correction
+
+
+
+
 The standard gamma correction value is 2.2 (decoder) or 0.45 (encoder) which roots back to the behavior of CRT displays. As discussed before, the relationship between input voltage and emitted light intensity of CRT display follows a power-law with exponent value (gamma variable) around 2.5. As display technology evolved, giving birth to LCD and LED displays, gamma correction was eventually standardized to the value known today of 2.2, in which it is applied to the sRGB color space ensuring the uniformity across all different display systems.
  
 
@@ -38,6 +50,10 @@ The standard gamma correction value is 2.2 (decoder) or 0.45 (encoder) which roo
 
 
 5.        Wider Applications Beyond Display Technologies:
+
+
+
+
 The original primary purpose of gamma correction was to compensate older display technologies such as CRT and LCD nonlinear response towards voltage input and output. In our modern time, gamma correction has been applied in much broader computing imaging application with the same goal, that is to maintain color and brightness images’ consistency across different platforms:
 
 * Photography: Analog camera’s film also has nonlinear response similar to CRT and LCD displays. Consequently, gamma correction is used to compensate the nonlinearity to ensure consistency of images that analog camera captures. Similarly, digital cameras gamma correction is used to adjust the raw sensor data from the photosensors so that it appears natural and reflect the true scene’s brightness and color.
