@@ -10,7 +10,7 @@ Even though modern display technology such as light-emitting diode (LED) display
 2.        Mathematical Definition
 Gamma correction is defined by a power-law relationship between normalized input pixel and normalized output pixel value. Generally, the input pixels are normalized between 0 and 1. Note that the larger the value here, the brighter it is and vice versa.
 
-![image](https://github.com/user-attachments/assets/4f6767e6-df27-47c2-b061-3ec5241fedf2)
+![image](https://github.com/user-attachments/assets/84149a34-e6f2-41f2-aada-ea6edea496c9)
 
 The only variable of this equation is gamma. If gamma variable is equal to one, then V_out and V_in would have the same value, in other words, linear relationship. When gamma variable is larger than one, the output pixels are darker. In contrast, when gamma variable is smaller than one, the output pixels are brighter.
  
@@ -26,9 +26,15 @@ Let us define gamma variable as gamma_encode = 1 / gamma_decode in which gamma_d
 
 
 
+
+
+
 4.        Standard Value of Gamma Correction
 The standard gamma correction value is 2.2 (decoder) or 0.45 (encoder) which roots back to the behavior of CRT displays. As discussed before, the relationship between input voltage and emitted light intensity of CRT display follows a power-law with exponent value (gamma variable) around 2.5. As display technology evolved, giving birth to LCD and LED displays, gamma correction was eventually standardized to the value known today of 2.2, in which it is applied to the sRGB color space ensuring the uniformity across all different display systems.
  
+
+
+
 
 
 5.        Wider Applications Beyond Display Technologies:
@@ -50,6 +56,7 @@ https://paroj.github.io/gltut/Illumination/Tut12%20Monitors%20and%20Gamma.html
 https://www.baeldung.com/cs/gamma-correction-brightness
 https://pyimagesearch.com/2015/10/05/opencv-gamma-correction/
 https://link.springer.com/chapter/10.1007/978-981-15-4466-8_3
+
 
  
  
