@@ -1,4 +1,4 @@
-Gamma Correction:
+Understanding the Gamma Correction Algorithm: Theory and Applications
 
 
 1.        Introduction
