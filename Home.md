@@ -6,8 +6,14 @@ Understanding the Gamma Correction Algorithm: Theory and Applications
 
 
 Gamma correction or better known as “Gamma” is a nonlinear operation used to encode and decode luminance values in computer vision. The original primary purpose of Gamma Correction is to compensate the nonlinear behavior towards voltage applied of older display devices such as cathode ray tube (CRT) and liquid crystal display (LCD) monitors, ensuring that images’ color and brightness appear consistent across different display devices and natural to the human eye. This is due to the nonlinear human eye perception sensitivity in differentiating darker tones than lighter ones.
+
+
+
 Gamma correction addresses the nonlinear sensitivity of human vision to brightness. The human eye perceives differences in darker tones more distinctly than in lighter ones, necessitating a non-linear adjustment to ensure visual accuracy in digital images. This perceptual alignment is critical for realistic rendering of scenes in applications ranging from photography to computer graphics.
 Even though modern display technology such as light-emitting diode (LED) display does not have the nonlinear behavior like CRT and LCD had, gamma correction is still used today in display devices. The image signal processor (ISP) in these LED monitors emulate the nonlinear behavior of CRT and LCD monitors to maintain visual consistencies across different display devices, ensuring backwards compatibility with older display devices.
+
+
+
 Furthermore, gamma correction has become integral to modern digital imaging standards, such as the sRGB color space. These standards ensure consistent visual output across devices, from mobile screens to professional displays, by encoding images with a predefined gamma value. Without gamma correction, modern devices would struggle to maintain compatibility with legacy systems or achieve visually accurate color and brightness representation.
 ![image](https://github.com/user-attachments/assets/f65d33d2-525a-4988-bed5-1e44924fcaf2)
 
